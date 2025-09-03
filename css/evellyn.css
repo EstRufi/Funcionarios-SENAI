@@ -1,0 +1,62 @@
+ /* reset css */
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body{
+   font-family: Arial, sans-serif;
+   background-color: rgb(21, 70, 100);
+   color: #fafafa;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px;
+   height: 1080px;
+
+ }
+ main{
+   max-width: 1200px;
+  width: 100%;
+  text-align: center;
+   
+   
+ }
+ h1{
+    font-size: 128px;
+    font-family: sans-serif;
+    text-align: center;
+
+ } 
+ h2{
+    text-align: center;
+    font-size: 48px;
+    font-family: sans-serif;
+    font-weight: 10;
+ }
+ .destaque {
+    background-color: rgb(0, 139, 226);
+    color: #fff;
+    padding: 0px 35px;
+    transition: 1s;
+    border-radius: 15px
+ }
+
+    .destaque:hover{
+        background-color: rgb(93, 129, 236);
+        padding: 10px 45px;
+    }
+.social-container img{
+   width: 100px;
+
+
+}
+.social-container{
+   background-color: rgb(151, 122, 190);
+   border-radius: 20px;
+   display: flex;
+   justify-content:  space-evenly;
+   padding: 40px;
+   margin: 15px;
+
+}
